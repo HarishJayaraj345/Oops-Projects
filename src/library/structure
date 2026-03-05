@@ -1,0 +1,10 @@
+LibraryManagementSystem(LMS)
+│
+├── LibraryItem (abstract)
+│     └── Book
+│
+├── User (abstract)
+│     ├── Student
+│     └── Teacher
+│
+└── Library
